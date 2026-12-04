@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EACARD Engenharia | Engenharia elétrica e automação industrial em São Paulo</title>
+<meta name="description" content="EACARD Engenharia e Consultoria. Decida com energia: engenharia elétrica, automação industrial, laudos técnicos e software próprio (CRONOS e VILI). São Paulo.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://eacard.com.br/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="EACARD Engenharia">
+<meta property="og:title" content="EACARD Engenharia | Decida com energia.">
+<meta property="og:description" content="Engenharia elétrica, automação industrial, laudos técnicos e software próprio para quem não aceita parar.">
+<meta property="og:url" content="https://eacard.com.br/">
+<meta property="og:image" content="https://eacard.com.br/assets/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"EACARD Engenharia","legalName":"EACARD Engenharia e Consultoria Ltda.","slogan":"Decida com energia.","url":"https://eacard.com.br/","logo":"https://eacard.com.br/assets/icone-512.png","image":"https://eacard.com.br/assets/compartilhar.png","email":"francisco.cardoso@eacard.com.br","taxID":"70.449.843/0001-55","description":"Engenharia elétrica, automação industrial, laudos técnicos, gestão de engenharia e software próprio (CRONOS e VILI).","address":{"@type":"PostalAddress","streetAddress":"Av. Marquês de São Vicente, 230, sala 908","addressLocality":"São Paulo","addressRegion":"SP","postalCode":"01139-000","addressCountry":"BR"},"areaServed":"BR","founder":{"@type":"Person","name":"Francisco Cardoso","jobTitle":"Engenheiro eletricista"},"sameAs":["https://www.linkedin.com/in/franciscocardoso"]}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: black tie power, few words, a lot of air
+   IDEA the facade of a private engineering house at night: ônix stone, wine light, platinum lines
+   PICTURE hero: a platinum sine trace across a wine glow, the arch of the logo cropped huge on the right
+   COLOUR ônix #0b0b0c ground throughout, bordeaux glow #4a1324, live wine #c23a5a accents, platinum #d0d3d8; one ivory band for contact
+   TYPE Bodoni Moda 400/500 display + Inter 300/400/500 text
+   LAYOUT laptop: hero full screen, services in 4 columns, product bands text + picture, contact two columns; phone stacked with menu */
+:root{color-scheme:dark;--onix:#0b0b0c;--onix2:#131315;--onix3:#1b1b1e;--bord:#4a1324;--vinho:#c23a5a;--plat:#d0d3d8;--ink:#f4f3f1;--mute:#a9abaf;--line:rgba(244,243,241,.12);--line2:rgba(244,243,241,.35);--marfim:#f7f5f1;--fd:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;--ft:Inter,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--onix);color:var(--ink);font:16px/1.6 var(--ft);font-weight:300;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%}
+.in{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.sec{padding-block:clamp(64px,9vw,128px)}
+h1,h2,h3{font-family:var(--fd);font-weight:400;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.04}
+h3{font-size:clamp(22px,2vw,26px);line-height:1.15}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:56ch;margin:18px 0 0}
+.k{font-size:14px;color:var(--vinho);font-weight:500;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:2px;font:500 15px var(--ft);text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.btn.p{background:var(--plat);color:var(--onix)}
+.btn.p:hover{background:#fff}
+.btn.s{border:1px solid var(--line2);color:var(--ink)}
+.btn.s:hover{border-color:var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--vinho);outline-offset:3px}
+/* topo */
+.top{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.top.on{background:rgba(11,11,12,.86);backdrop-filter:blur(10px);border-color:var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:500 17px var(--fd);letter-spacing:.26em}
+.brand img{width:34px;height:34px}
+.menu{display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);font-size:14px}
+.menu a{text-decoration:none;color:var(--mute);transition:color .2s}
+.menu a:hover{color:var(--ink)}
+.menu .btn{min-height:40px;padding:0 18px;color:var(--onix)}
+.tog{display:none;background:none;border:1px solid var(--line2);color:var(--ink);font:400 14px var(--ft);min-height:44px;padding:0 16px;border-radius:2px;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:min(100svh,940px);display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden;background:radial-gradient(110% 85% at 82% 58%,#4a1324 0%,#22090f 36%,var(--onix) 70%)}
+.hero .art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .in{position:relative;width:100%;align-self:center;padding-top:120px;padding-bottom:64px}
+.hero h1{font-size:clamp(52px,9.4vw,132px);line-height:.95;letter-spacing:-.035em;max-width:9ch}
+.hero .lead{color:#c3c4c7}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.facts{position:relative;border-top:1px solid var(--line);background:linear-gradient(transparent,rgba(11,11,12,.6))}
+.facts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts div{padding:22px 0;padding-right:20px}
+.facts div+div{border-left:1px solid var(--line);padding-left:clamp(16px,3vw,36px)}
+.facts b{display:block;font:400 clamp(20px,2.2vw,26px)/1.15 var(--fd)}
+.facts span{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:no-preference){.trace{stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 3s cubic-bezier(.3,.6,.2,1) .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+/* serviços */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.head .lead{margin:0}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.svc article{padding:32px clamp(16px,2vw,28px) 8px 0}
+.svc article+article{border-left:1px solid var(--line);padding-left:clamp(16px,2vw,28px)}
+.svc svg{width:40px;height:40px;margin-bottom:22px}
+.svc p{color:var(--mute);margin:12px 0 16px;font-size:15px}
+.svc ul{list-style:none;margin:0;padding:0;font-size:14px;color:#c9cacd}
+.svc li{padding:8px 0;border-top:1px solid var(--line)}
+/* produtos */
+.prod{background:var(--onix2);border-block:1px solid var(--line)}
+.prod.alt{background:var(--onix)}
+.pg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:center}
+.prod.alt .pg{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.prod.alt .pic{order:-1}
+.pname{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.pname svg{width:46px;height:46px}
+.pname b{font:400 30px/1 var(--fd);letter-spacing:.18em}
+.pname span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+.feat{list-style:none;margin:28px 0 32px;padding:0;display:grid;gap:0}
+.feat li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:15px;color:#d5d6d8}
+.feat li::before{content:"";width:8px;height:8px;margin-top:8px;border:1px solid var(--vinho);transform:rotate(45deg)}
+.pic{background:var(--onix3);border:1px solid var(--line);border-radius:6px;padding:clamp(18px,2.4vw,28px);box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.ph{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.ph b{color:var(--ink);font-weight:500}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.kp div{background:var(--onix2);border:1px solid var(--line);border-radius:4px;padding:12px}
+.kp b{display:block;font:400 clamp(22px,2.4vw,30px)/1.1 var(--fd);white-space:nowrap}
+.kp span{font-size:12px;color:var(--mute)}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.2em;gap:12px;align-items:center;font-size:13px}
+.row i{display:block;height:8px;border-radius:4px;background:linear-gradient(90deg,#6b1a2e,var(--vinho))}
+.row em{font-style:normal;text-align:right;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.oc{margin-top:16px;padding:12px 14px;border-left:2px solid var(--vinho);background:rgba(194,58,90,.07);font-size:13px;color:#d5d6d8}
+.oc b{color:var(--ink);font-weight:500}
+.sample{font-size:12px;color:#7d7f84;margin:12px 0 0}
+.chart{position:relative;height:220px;margin:6px 0 4px}
+.chart svg{position:absolute;inset:0;width:100%;height:100%}
+.lg2{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--mute)}
+.lg2 i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:6px}
+/* método */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);counter-reset:s}
+.steps div{border-top:1px solid var(--plat);padding-top:20px}
+.steps b{display:block;font:400 54px/1 var(--fd);color:var(--vinho);margin-bottom:14px}
+.steps p{color:var(--mute);font-size:15px;margin:10px 0 0}
+/* sobre */
+.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.mono{aspect-ratio:4/5;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;background:radial-gradient(80% 60% at 50% 40%,#2a0c16,var(--onix2) 70%)}
+.mono img{width:58%}
+.about p{color:#c9cacd;max-width:60ch}
+.sign{margin-top:28px;font:400 22px var(--fd)}
+.sign span{display:block;font:300 14px var(--ft);color:var(--mute);margin-top:4px}
+/* contato */
+.ct{background:var(--marfim);color:#141414}
+.ct .k{color:#7a1f34}
+.ct .lead{color:#55585e}
+.cg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px)}
+.info{margin-top:36px;display:grid;gap:18px;font-size:15px}
+.info b{display:block;font-weight:500;font-size:13px;color:#7a1f34;margin-bottom:2px}
+form{display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+label{display:grid;gap:6px;font-size:13px;font-weight:500;color:#3a3c40}
+label.w{grid-column:1/-1}
+input,textarea,select{font:400 16px var(--ft);color:#141414;background:#fff;border:1px solid #cfccc6;border-radius:2px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:130px;resize:vertical}
+form .btn{grid-column:1/-1;justify-self:start;background:var(--onix);color:#fff;border:0;cursor:pointer;font-size:15px}
+form .btn:hover{background:#7a1f34}
+.ok{grid-column:1/-1;font-size:14px;color:#7a1f34;min-height:1.4em;margin:0}
+/* rodapé */
+footer{border-top:1px solid var(--line);padding-block:44px;font-size:14px;color:var(--mute)}
+footer .in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc article:nth-child(3){border-left:0;padding-left:0}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.menu{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(11,11,12,.97);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 20px;display:none}.menu a{padding:14px 0;border-top:1px solid var(--line);font-size:16px}.menu .btn{margin-top:14px;min-height:48px}.top.open .menu{display:flex}.top.open{background:rgba(11,11,12,.97)}.tog{display:inline-flex;align-items:center}.head,.pg,.prod.alt .pg,.about,.cg{grid-template-columns:minmax(0,1fr)}.prod.alt .pic{order:0}.mono{max-width:360px;aspect-ratio:1/1}}
+@media(max-width:600px){.facts .in{grid-template-columns:minmax(0,1fr)}.facts div{padding:12px 0}.facts div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.hero .in{padding-top:104px;padding-bottom:40px}.svc{grid-template-columns:minmax(0,1fr)}.svc article+article{border-left:0;padding-left:0}.steps{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.kp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.kp div:last-child{grid-column:1/-1}.row{grid-template-columns:minmax(0,7em) minmax(0,1fr) 3.8em}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+ <div class="in">
+  <a class="brand" href="#inicio" aria-label="EACARD, início"><img src="assets/simbolo-escuro.svg" alt="">EACARD</a>
+  <button class="tog" id="tog" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu">
+   <a href="#servicos">Engenharia</a><a href="#cronos">CRONOS</a><a href="#vili">VILI</a><a href="#sobre">Sobre</a>
+   <a class="btn p" href="#contato">Fale comigo</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <svg class="art" id="art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <div class="in">
+  <h1>Decida com energia.</h1>
+  <p class="lead">Engenharia elétrica, automação industrial e software próprio para quem não aceita parar. Medimos, registramos e otimizamos cada quilowatt da sua planta.</p>
+  <div class="ctas"><a class="btn p" href="#contato">Agendar uma conversa</a><a class="btn s" href="#cronos">Conhecer o CRONOS</a></div>
+ </div>
+ <div class="facts"><div class="in">
+  <div><b>Engenharia elétrica</b><span>Potência, proteção e qualidade de energia</span></div>
+  <div><b>Automação industrial</b><span>CLPs, supervisórios e integração</span></div>
+  <div><b>Software próprio</b><span>CRONOS e VILI</span></div>
+ </div></div>
+</section>
+
+<section class="sec" id="servicos"><div class="in">
+ <div class="head">
+  <div><p class="k">O que fazemos</p><h2>Do cálculo ao laudo, com assinatura de engenheiro.</h2></div>
+  <p class="lead">Atuamos onde a energia vira produção: subestações, painéis, motores, linhas de processo. Cada entrega sai com responsabilidade técnica registrada no CREA-SP.</p>
+ </div>
+ <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="sec prod" id="cronos"><div class="in pg">
+ <div>
+  <div class="pname"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#d0d3d8" stroke-width="1.5"/><path d="M24 10V24L33 30" fill="none" stroke="#c23a5a" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="2" fill="#d0d3d8"/></svg><div><b>CRONOS</b><span>Historiador de processo</span></div></div>
+  <h2>A memória da sua planta, turno a turno.</h2>
+  <p class="lead">O supervisório mostra o agora e esquece. O CRONOS guarda cada variável do CLP com data e hora e transforma isso em relatório, sem tocar no controle.</p>
+  <ul class="feat">
+   <li>Lê CLPs Siemens, Rockwell, Schneider, ABB e WEG por S7, Modbus TCP e OPC UA</li>
+   <li>Somente leitura por construção: as funções de escrita não existem no código</li>
+   <li>Boletim do turno pronto um minuto depois da troca</li>
+   <li>Diário de ocorrências com hipótese, evidências e ação sugerida</li>
+   <li>Roda dentro da planta, sem internet, e o histórico é do cliente</li>
+  </ul>
+  <a class="btn s" href="#contato">Agendar uma demonstração</a>
+ </div>
+ <div class="pic">
+  <div class="ph"><span><b>Boletim do turno B</b> · 14:00 às 22:00</span><span>Linha 2</span></div>
+  <div class="kp"><div><b>96,4%</b><span>Disponibilidade</span></div><div><b>38</b><span>Bateladas</span></div><div><b>2</b><span>Ocorrências</span></div></div>
+  <div class="rows" id="rows"></div>
+  <div class="oc"><b>Ocorrência 17:42:</b> queda de vazão no FT-204 por 6 min. Hipótese: válvula de controle travada. Ação sugerida: inspecionar o posicionador.</div>
+  <p class="sample">Dados ilustrativos.</p>
+ </div>
+</div></section>
+
+<section class="sec prod alt" id="vili"><div class="in pg">
+ <div>
+  <div class="pname"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#d0d3d8" stroke-width="1.5"/><path d="M9 24C13 14,18 14,22 24S31 34,35 24S39 18,40 20" fill="none" stroke="#c23a5a" stroke-width="2" stroke-linecap="round"/></svg><div><b>VILI</b><span>Gestão de energia com inteligência artificial</span></div></div>
+  <h2>Antes da multa chegar, o VILI avisa.</h2>
+  <p class="lead">Telemetria a cada 5 segundos dos multimedidores da planta e uma inteligência artificial que entende de energia elétrica e responde em português.</p>
+  <ul class="feat">
+   <li>Alertas de ultrapassagem de demanda e de fator de potência baixo</li>
+   <li>Qualidade de energia monitorada em tempo real, com unifilar vivo da planta</li>
+   <li>Health Score: a saúde elétrica de cada carga pela sua assinatura</li>
+   <li>Consumo separado por equipamento (NILM), sem medidor em cada máquina</li>
+   <li>Assistente que responde perguntas sobre a sua energia em português</li>
+  </ul>
+  <a class="btn s" href="#contato">Quero conhecer o VILI</a>
+ </div>
+ <div class="pic">
+  <div class="ph"><span><b>Demanda ativa</b> · hoje, 06:00 às 18:00</span><span>QGBT principal</span></div>
+  <div class="chart" id="chart"><svg id="dem" aria-label="Curva de demanda com alerta antes de ultrapassar a demanda contratada"></svg></div>
+  <div class="lg2"><span><i style="background:#d0d3d8"></i>Demanda medida</span><span><i style="background:#c23a5a"></i>Demanda contratada</span></div>
+  <div class="oc"><b>Alerta 10:52:</b> tendência de ultrapassar a demanda contratada em 9 minutos. Sugestão: escalonar a partida do compressor C-3.</div>
+  <p class="sample">Dados ilustrativos.</p>
+ </div>
+</div></section>
+
+<section class="sec" id="metodo"><div class="in">
+ <div class="head"><div><p class="k">Como trabalhamos</p><h2>Medir antes de opinar.</h2></div><p class="lead">Engenharia boa começa com dados e termina com a planta rodando melhor do que estava.</p></div>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="sec prod" id="sobre"><div class="in about">
+ <div class="mono"><img src="assets/simbolo-escuro.svg" alt="Símbolo da EACARD: um arco com a letra A e uma onda senoidal"></div>
+ <div>
+  <p class="k">Sobre a EACARD</p>
+  <h2>Elétrica, Automação e um sobrenome na porta.</h2>
+  <p class="lead">EACARD junta Elétrica, Automação e Cardoso. É a casa de engenharia de Francisco Cardoso, engenheiro eletricista sênior com carreira de diretor de engenharia, para quem cada projeto leva o próprio nome.</p>
+  <p>Especialista em sistemas elétricos de potência, instrumentação e painéis de média e baixa tensão, com projetos desenvolvidos em EPLAN, estudos elétricos em ETAP e formação pela Fundação Getulio Vargas.</p>
+  <p>O símbolo diz o resto: o arco é a porta de um painel e o rótulo de um vinho de guarda, o A é de Automação, e no lugar do traço corre uma onda senoidal, a corrente alternada que move toda indústria.</p>
+  <div class="sign">Francisco Cardoso<span>Engenheiro eletricista sênior · Sócio-diretor</span></div>
+ </div>
+</div></section>
+
+<section class="sec ct" id="contato"><div class="in cg">
+ <div>
+  <p class="k">Contato</p>
+  <h2>Conte o desafio. A engenharia fica com a gente.</h2>
+  <p class="lead">Cada planta é única. Começamos com uma conversa e, quando fizer sentido, uma visita técnica para entender o problema antes de qualquer número.</p>
+  <div class="info">
+   <div><b>E-mail</b><a href="mailto:francisco.cardoso@eacard.com.br">francisco.cardoso@eacard.com.br</a></div>
+   <div><b>Endereço</b>Av. Marquês de São Vicente, 230, sala 908<br>Barra Funda, São Paulo, SP</div>
+  </div>
+ </div>
+ <form id="form" novalidate>
+  <label for="f-nome">Nome<input id="f-nome" name="nome" autocomplete="name" required></label>
+  <label for="f-emp">Empresa<input id="f-emp" name="empresa" autocomplete="organization"></label>
+  <label for="f-mail">E-mail<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+  <label for="f-tel">Telefone<input id="f-tel" name="telefone" type="tel" autocomplete="tel"></label>
+  <label class="w" for="f-ass">Assunto<select id="f-ass" name="assunto"><option>Projeto elétrico</option><option>Automação industrial</option><option>Laudo, perícia ou vistoria</option><option>CRONOS</option><option>VILI</option><option>Outro</option></select></label>
+  <label class="w" for="f-msg">Mensagem<textarea id="f-msg" name="mensagem" required></textarea></label>
+  <button class="btn" type="submit">Enviar mensagem</button>
+  <p class="ok" id="ok" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="in">
+ <span><b style="font:400 18px var(--fd);color:var(--ink);margin-right:14px">Decida com energia.</b>© <span id="ano"></span> EACARD Engenharia e Consultoria Ltda. · CNPJ 70.449.843/0001-55 · São Paulo</span>
+ <nav><a href="#servicos">Engenharia</a><a href="#cronos">CRONOS</a><a href="#vili">VILI</a><a href="#contato">Contato</a></nav>
+</div></footer>
+
+<script>
+{
+const P='#d0d3d8',V='#c23a5a';
+// Arte do topo: arco da logo enorme à direita + onda platinada com brilho vinho
+const art=document.getElementById('art');
+let d='';for(let i=0;i<=240;i++){const t=i/240,x=-40+t*1520,amp=40+150*Math.sin(Math.PI*t),y=470+amp*Math.sin(t*Math.PI*7.5);d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
+art.innerHTML=`<defs><filter id="gl" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="12"/></filter><linearGradient id="fd" x1="0" x2="1"><stop offset="0" stop-color="${P}" stop-opacity=".15"/><stop offset=".5" stop-color="${P}" stop-opacity=".9"/><stop offset="1" stop-color="${P}" stop-opacity=".35"/></linearGradient></defs>
+<g opacity=".16" transform="translate(930 90) scale(3.1)"><path d="M44 186V86A56 56 0 0 1 156 86V186Z" fill="none" stroke="${P}" stroke-width=".6"/><path d="M52 178V86A48 48 0 0 1 148 86V178Z" fill="none" stroke="${P}" stroke-width=".3"/></g>
+<path d="${d}" fill="none" stroke="${V}" stroke-width="16" opacity=".32" filter="url(#gl)"/>
+<path class="trace" d="${d}" fill="none" stroke="url(#fd)" stroke-width="1.6"/>`;
+
+// Serviços (objeto social da empresa)
+const ic={
+ raio:`<path d="M22 4L10 23h9l-3 13 14-20h-9z" fill="none" stroke="${P}" stroke-width="1.4" stroke-linejoin="round"/>`,
+ clp:`<rect x="5" y="9" width="30" height="22" rx="1.5" fill="none" stroke="${P}" stroke-width="1.4"/><path d="M10 15h6M10 20h6M10 25h6" stroke="${V}" stroke-width="1.4"/><circle cx="27" cy="20" r="4" fill="none" stroke="${P}" stroke-width="1.4"/>`,
+ laudo:`<path d="M10 4h14l7 7v25H10z" fill="none" stroke="${P}" stroke-width="1.4" stroke-linejoin="round"/><path d="M15 19h11M15 24h11M15 29h7" stroke="${V}" stroke-width="1.4"/>`,
+ gestao:`<path d="M5 33h30" stroke="${P}" stroke-width="1.4"/><path d="M9 28l8-9 6 5 9-12" fill="none" stroke="${V}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`
+};
+const S=[
+ ['raio','Engenharia elétrica','Sistemas de potência projetados para não falhar e para não desperdiçar.',['Projetos básicos e executivos','Proteção e seletividade','Qualidade de energia','Eficiência energética']],
+ ['clp','Automação industrial','Controle, supervisão e integração de dados do chão de fábrica à diretoria.',['CLPs e supervisórios','Integração por OPC UA e Modbus','Diagramas e memoriais','Comissionamento']],
+ ['laudo','Laudos e consultoria técnica','Opinião técnica independente, assinada e defensável.',['Laudos técnicos','Perícias e vistorias','Auditorias e inspeções','Fiscalização de obras']],
+ ['gestao','Gestão de engenharia','Manutenção e projetos tratados como negócio, com indicadores.',['Engenharia de manutenção','Confiabilidade operacional','Otimização de processos','Gestão de projetos industriais']]
+];
+document.getElementById('svc').innerHTML=S.map(([i,t,p,l])=>`<article><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+// CRONOS: produção por hora (ilustrativo)
+const R=[['14h às 16h',92,'9 bat.'],['16h às 18h',100,'10 bat.'],['18h às 20h',71,'7 bat.'],['20h às 22h',122,'12 bat.']];
+const mx=Math.max(...R.map(r=>r[1]));
+document.getElementById('rows').innerHTML=R.map(([a,v,e])=>`<div class="row"><span>${a}</span><i style="width:${(v/mx*100).toFixed(0)}%"></i><em>${e}</em></div>`).join('');
+
+// VILI: curva de demanda (ilustrativo)
+const dem=document.getElementById('dem');
+const H=[610,640,700,820,905,955,990,1010,960,930,975,990,940];
+const draw=()=>{const W=dem.clientWidth,Ht=dem.clientHeight,m={l:44,r:12,t:12,b:24},lim=1000,lo=500,hi=1100;
+ const x=i=>m.l+i*(W-m.l-m.r)/(H.length-1),y=v=>m.t+(hi-v)/(hi-lo)*(Ht-m.t-m.b);
+ const pts=H.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`);
+ const area=`M${x(0)},${y(lo)} L${pts.join(' L')} L${x(H.length-1)},${y(lo)} Z`;
+ const ticks=[600,800,1000].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="rgba(244,243,241,.08)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" fill="#7d7f84" font-size="11">${v}</text>`).join('');
+ const hrs=H.map((_,i)=>(i%(W<420?4:2)===0)?`<text x="${x(i)}" y="${Ht-6}" text-anchor="middle" fill="#7d7f84" font-size="11">${6+i}h</text>`:'').join('');
+ dem.innerHTML=`<defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${P}" stop-opacity=".22"/><stop offset="1" stop-color="${P}" stop-opacity="0"/></linearGradient></defs>${ticks}${hrs}
+ <text x="${m.l}" y="${m.t-2}" fill="#7d7f84" font-size="11" dy="10" dx="4">kW</text>
+ <path d="${area}" fill="url(#ar)"/><polyline points="${pts.join(' ')}" fill="none" stroke="${P}" stroke-width="1.8"/>
+ <line x1="${m.l}" x2="${W-m.r}" y1="${y(lim)}" y2="${y(lim)}" stroke="${V}" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <circle cx="${x(7)}" cy="${y(H[7])}" r="5" fill="${V}"/><circle cx="${x(7)}" cy="${y(H[7])}" r="11" fill="none" stroke="${V}" stroke-opacity=".5"/>`};
+const ro=new ResizeObserver(draw);ro.observe(dem);
+
+// Método
+const M=[['Diagnóstico','Visita técnica, medições e leitura dos dados que a planta já gera.'],['Projeto','Cálculo, especificação e documentação com responsabilidade técnica.'],['Execução','Acompanhamento de obra, comissionamento e partida assistida.'],['Dados contínuos','CRONOS e VILI mantêm a planta medida depois da entrega.']];
+document.getElementById('steps').innerHTML=M.map(([t,p],i)=>`<div><b>${i+1}</b><h3>${t}</h3><p>${p}</p></div>`).join('');
+
+// Topo fixo e menu do celular
+const top=document.getElementById('top'),tog=document.getElementById('tog');
+const onScroll=()=>top.classList.toggle('on',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
+tog.addEventListener('click',()=>{const o=top.classList.toggle('open');tog.setAttribute('aria-expanded',o);tog.textContent=o?'Fechar':'Menu'});
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>{top.classList.remove('open');tog.setAttribute('aria-expanded','false');tog.textContent='Menu'}));
+
+// Formulário: abre o e-mail do visitante já preenchido para a EACARD
+const form=document.getElementById('form'),ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{e.preventDefault();
+ const req=[...form.querySelectorAll('[required]')].filter(i=>!i.value.trim()||(i.type==='email'&&!/^\S+@\S+\.\S+$/.test(i.value)));
+ if(req.length){ok.textContent='Preencha nome, um e-mail válido e a mensagem.';req[0].focus();return}
+ const v=n=>form.elements[n].value.trim();
+ const corpo=`Nome: ${v('nome')}\nEmpresa: ${v('empresa')||'-'}\nE-mail: ${v('email')}\nTelefone: ${v('telefone')||'-'}\n\n${v('mensagem')}`;
+ location.href='mailto:francisco.cardoso@eacard.com.br?subject='+encodeURIComponent('Site EACARD: '+v('assunto')+' ('+v('nome')+')')+'&body='+encodeURIComponent(corpo);
+ ok.textContent='Abrimos o seu programa de e-mail com a mensagem pronta. É só clicar em enviar.';});
+document.getElementById('ano').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
