@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRONOS: gêmeo digital de refinaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE a control room speaking plainly: tag, value, what it means, what to do
+   IDEA a virtual refinery turning slowly while CRONOS walks through its layers, faceplates pinned to the equipment
+   COLOUR ônix #0b0b0c night, platinum lines, teal #6fd6cb for healthy process, amber #e3a64b warning, live wine #c23a5a alarm
+   TYPE Inter for UI, JetBrains Mono for tags and values, Bodoni Moda only in the page header
+   LAYOUT one 16:9 stage: brand top-left, KPIs left, insight bottom-right, layer navigation bottom */
+:root{color-scheme:dark;--onix:#0b0b0c;--ink:#f4f3f1;--mute:#9a9ca1;--line:rgba(244,243,241,.12);--ok:#6fd6cb;--warn:#e3a64b;--alm:#c23a5a;--glass:rgba(12,14,17,.72)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--onix);color:var(--ink);font:15px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+.pg{max-width:1440px;margin:0 auto;padding:clamp(18px,3vw,40px) max(3vw,14px)}
+.pg h1{font:400 clamp(26px,3.2vw,40px)/1.1 "Bodoni Moda",Georgia,serif;margin:0}
+.pg>p{color:var(--mute);margin:8px 0 18px;max-width:80ch}
+.stage{position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#07080a;container-type:inline-size;user-select:none;touch-action:pan-y;cursor:grab}
+.stage:active{cursor:grabbing}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#leaders line{stroke-width:1}
+#leaders circle{stroke-width:1.2;fill:#07080a}
+#fps{position:absolute;inset:0;pointer-events:none}
+.fp{position:absolute;left:0;top:0;width:clamp(128px,13.5cqi,178px);padding:7px 9px 8px;background:var(--glass);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-left:2px solid var(--c,var(--ok));border-radius:4px;opacity:0;transition:opacity .6s;will-change:transform}
+.fp.on{opacity:1}
+.fp .t{display:flex;justify-content:space-between;align-items:center;gap:6px;font:500 clamp(9px,.82cqi,11px) "JetBrains Mono",Consolas,monospace;letter-spacing:.04em;color:#d0d3d8}
+.fp .t i{width:6px;height:6px;border-radius:50%;background:var(--c,var(--ok));box-shadow:0 0 8px var(--c,var(--ok));flex:none}
+.fp .d{font-size:clamp(8.5px,.76cqi,10.5px);color:#8d9096;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fp .v{font:500 clamp(15px,1.6cqi,21px)/1.15 "JetBrains Mono",Consolas,monospace;color:var(--ink);margin-top:3px;font-variant-numeric:tabular-nums}
+.fp .v small{font-size:.55em;color:#9a9ca1;margin-left:4px}
+.fp svg{display:block;width:100%;height:clamp(14px,1.8cqi,22px);margin-top:4px}
+.fp .bar{height:4px;background:rgba(255,255,255,.08);border-radius:2px;margin-top:5px;overflow:hidden}
+.fp .bar b{display:block;height:100%;background:var(--c,var(--ok))}
+.hud{position:absolute;pointer-events:none}
+.marca{left:2.2cqi;top:2.2cqi}
+.marca b{display:block;font:600 clamp(14px,1.9cqi,26px)/1 Inter,Arial,sans-serif;letter-spacing:.32em}
+.marca span{display:block;font-size:clamp(9px,.95cqi,13px);color:#a7aaaf;margin-top:6px;letter-spacing:.04em}
+.marca em{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font:500 clamp(8px,.72cqi,10px) Inter,Arial,sans-serif;letter-spacing:.18em;color:var(--ok);font-style:normal;border:1px solid rgba(111,214,203,.35);border-radius:20px;padding:3px 9px}
+.marca em::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok);animation:pisca 1.6s infinite}
+@keyframes pisca{50%{opacity:.25}}
+.kpis{left:2.2cqi;top:calc(2.2cqi + clamp(70px,8.5cqi,110px));display:grid;gap:.8cqi;width:clamp(120px,15cqi,200px)}
+.kpi{background:var(--glass);border:1px solid var(--line);border-radius:4px;padding:.7cqi .9cqi}
+.kpi span{display:block;font-size:clamp(8px,.72cqi,10px);letter-spacing:.14em;text-transform:uppercase;color:#8d9096}
+.kpi b{display:block;font:500 clamp(13px,1.45cqi,19px)/1.2 "JetBrains Mono",Consolas,monospace;font-variant-numeric:tabular-nums;margin-top:2px}
+.kpi b small{font-size:.6em;color:#9a9ca1;margin-left:3px}
+.insight{right:2.2cqi;bottom:calc(2.2cqi + clamp(34px,4.2cqi,54px));width:clamp(220px,31cqi,430px);background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-top:2px solid var(--alm);border-radius:4px;padding:1.1cqi 1.3cqi}
+.insight .h{display:flex;justify-content:space-between;gap:8px;font:500 clamp(8px,.75cqi,10.5px) Inter,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e6a3b4}
+.insight .h span{color:#8d9096;letter-spacing:.08em}
+.insight p{margin:.6cqi 0 0;font-size:clamp(10.5px,1.08cqi,14.5px);line-height:1.5;color:#e7e8ea;min-height:4.5em}
+.insight .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:.6cqi}
+.insight .tags i{font:500 clamp(8px,.7cqi,10px) "JetBrains Mono",Consolas,monospace;font-style:normal;color:#b9bcc1;border:1px solid var(--line);border-radius:3px;padding:1px 6px}
+.nav{left:2.2cqi;right:2.2cqi;bottom:2.2cqi;display:flex;gap:.5cqi;pointer-events:auto}
+.nav button{flex:1;appearance:none;border:1px solid var(--line);background:var(--glass);color:#a7aaaf;font:500 clamp(8px,.8cqi,11.5px) Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:.75cqi .5cqi;border-radius:3px;cursor:pointer;position:relative;overflow:hidden;white-space:nowrap}
+.nav button.on{color:var(--ink);border-color:rgba(244,243,241,.35)}
+.nav button u{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--alm);text-decoration:none}
+.nav button.on u{width:var(--p,0%)}
+.leg{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--mute)}
+.leg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+@container (max-width:720px){.kpis{display:none}.fp svg{display:none}.insight{width:54cqi}.insight .tags{display:none}}
+</style>
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add("embed")</script>
+<style>html.embed body{background:#07080a}html.embed .pg{padding:0;max-width:none}html.embed .pg>h1,html.embed .pg>p,html.embed .leg,html.embed .refs{display:none}html.embed .stage{border:0;border-radius:0;width:min(100vw,177.78vh);margin:0 auto}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="pg">
+ <h1>CRONOS · gêmeo digital de refinaria</h1>
+ <p>Uma refinaria virtual gira enquanto o CRONOS percorre as camadas de supervisão. Os faceplates mostram temperatura, pressão, vazão, densidade e nível presos aos equipamentos, e a análise inteligente cruza esses dados. Clique nas camadas ou arraste a cena para navegar.</p>
+ <div class="stage" id="stage">
+  <canvas id="c"></canvas>
+  <svg id="leaders"></svg>
+  <div id="fps"></div>
+  <div class="hud marca"><b>CRONOS</b><span>Gêmeo digital · Unidade de destilação</span><em>SIMULAÇÃO EM TEMPO REAL</em></div>
+  <div class="hud kpis">
+   <div class="kpi"><span>Carga processada</span><b id="k1">52.300<small>m³/d</small></b></div>
+   <div class="kpi"><span>Rendimento destilados</span><b id="k2">71,4<small>%</small></b></div>
+   <div class="kpi"><span>Energia específica</span><b id="k3">11,8<small>kWh/m³</small></b></div>
+   <div class="kpi"><span>Disponibilidade</span><b id="k4">99,2<small>%</small></b></div>
+  </div>
+  <div class="hud insight"><div class="h">Análise inteligente <span id="ih">Visão geral</span></div><p id="it"></p><div class="tags" id="itags"></div></div>
+  <div class="hud nav" id="nav"></div>
+ </div>
+ <div class="leg"><span><i style="background:var(--ok)"></i>normal</span><span><i style="background:var(--warn)"></i>atenção</span><span><i style="background:var(--alm)"></i>alarme</span><span>Refinaria virtual com dados simulados, para demonstração.</span></div>
+</div>
+<script type="module" src="./refinaria.js"></script>
+</body>
+</html>

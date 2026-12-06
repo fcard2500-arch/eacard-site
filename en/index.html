@@ -39,7 +39,7 @@
   <a class="brand" href="#home" aria-label="EACARD, home"><img src="../assets/simbolo-escuro.svg" alt="">EACARD</a>
   <button class="tog" id="tog" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav class="menu" id="menu">
-   <a href="#industries">Industries</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#about">About us</a>
+   <a href="#industries">Industries</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#digital-twin">Digital twin</a><a href="#about">About us</a>
    <a class="lang" href="../index.html" hreflang="pt-BR" lang="pt-BR" title="Versão em português">PT</a>
    <a class="lang" href="../es/index.html" hreflang="es" lang="es" title="Versión en español">ES</a>
    <a class="btn p" href="#contact">Contact us</a>
@@ -146,6 +146,28 @@
   </div>
  </div>
 </div></section>
+
+<!--gemeo-->
+<section class="sec" id="digital-twin"><div class="in">
+ <div class="head rv">
+  <div><p class="k">Digital twin</p><h2>CRONOS in any production process.</h2></div>
+  <p class="lead">Two virtual plants, very different processes, the same logic: CRONOS reads the process in real time and points out, before the shift ends, the decisions that recover output, energy and material. Click the layers or drag the scene.</p>
+ </div>
+ <div class="seg rv" id="gseg" role="tablist" aria-label="Choose the plant">
+  <button role="tab" aria-selected="true" data-g="refinaria"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 40V20h6v20M20 40V10h8v30M32 40V24h6v16" fill="none" stroke="#d0d3d8" stroke-width="1.5"/><path d="M24 10V5" stroke="#c23a5a" stroke-width="2" stroke-linecap="round"/><path d="M6 40h36" stroke="#d0d3d8" stroke-width="1.5"/></svg><b>Refinery</b><span>Distillation, tanks, energy and maintenance</span></button>
+  <button role="tab" aria-selected="false" data-g="cabos"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="none" stroke="#d0d3d8" stroke-width="1.5"/><circle cx="24" cy="24" r="7" fill="none" stroke="#c23a5a" stroke-width="2"/><circle cx="24" cy="24" r="12" fill="none" stroke="#d0d3d8" stroke-width=".8" stroke-dasharray="2 3"/></svg><b>Electrical cables</b><span>From aluminium melting to the final reel</span></button>
+ </div>
+ <div class="gview rv"><iframe id="gif" title="CRONOS digital twin" allow="fullscreen" data-q="&lang=en"></iframe></div>
+ <div class="gfoot"><span>Virtual plants with simulated data, for demonstration.</span><a id="gfull" href="../gemeo/refinaria.html?embed=1&lang=en" target="_blank" rel="noopener">Open full screen ↗</a></div>
+ <div class="gref" id="gref" hidden><h3>What studies and suppliers report in cable manufacturing</h3><p>Published gains from advanced monitoring and artificial intelligence. Figures vary from plant to plant and show the potential; supplier figures are their own claims.</p><div class="gcards"><article><b>≈ 5%</b><h4>thinner insulation</h4><p>Inline X-ray at the extruder exit lets the line run close to minimum tolerance.</p><a href="https://umformtechnik.net/wire/Content/Reports/Reliable-inline-quality-control-in-CV-lines" target="_blank" rel="noopener">Measurement supplier, CV lines</a></article><article><b>−40%</b><h4>extrusion scrap</h4><p>Older lines moved to data-driven production, with 85% more capacity.</p><a href="https://niotek.net/en/case-study/cable-manufacturing-enhanced-production" target="_blank" rel="noopener">Supplier case study</a></article><article><b>up to −37%</b><h4>energy in wire drawing</h4><p>Die geometry and drawing speed tuned from data (steel wire).</p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10004244/" target="_blank" rel="noopener">Scientific paper, Materials</a></article><article><b>Predictive</b><h4>in casting and rolling</h4><p>Temperature, vibration and displacement analysed in real time anticipate failures.</p><a href="https://wiretech.com/2026/07/predictive-maintenance-in-continuous-casting-and-rolling-ccr-plants/" target="_blank" rel="noopener">Wire Technology, CCR plants</a></article><article><b>AI</b><h4>predicts insulation thickness</h4><p>Machine learning predicts XLPE thickness before the final measurement.</p><a href="https://www.engineeringletters.com/issues_v27/issue_4/EL_27_4_32.pdf" target="_blank" rel="noopener">Engineering Letters, vol. 27</a></article><article><b>−50%</b><h4>scrap with a digital twin</h4><p>In another processing industry, with 10% less raw material.</p><a href="https://www.sciencedirect.com/science/article/abs/pii/S2210537922000026" target="_blank" rel="noopener">Scientific paper, ScienceDirect</a></article></div></div>
+</div></section>
+<script>
+(()=>{const P='../gemeo/',f=document.getElementById('gif'),seg=document.getElementById('gseg'),full=document.getElementById('gfull'),ref=document.getElementById('gref'),q=f.dataset.q;let atual='refinaria',carregado=false;
+const abre=g=>{atual=g;const u=P+g+'.html?embed=1'+q;full.href=u;ref.hidden=g!=='cabos';if(carregado)f.src=u;seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.g===g))};
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b)abre(b.dataset.g)});
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){carregado=true;f.src=P+atual+'.html?embed=1'+q;o.disconnect()}},{rootMargin:'400px'}).observe(f);})();
+</script>
+<!--/gemeo-->
 
 <section class="sec" id="about"><div class="in">
  <div class="about rv">

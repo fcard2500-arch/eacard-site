@@ -39,7 +39,7 @@
   <a class="brand" href="#inicio" aria-label="EACARD, início"><img src="assets/simbolo-escuro.svg" alt="">EACARD</a>
   <button class="tog" id="tog" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav class="menu" id="menu">
-   <a href="#setores">Setores</a><a href="#solucoes">Soluções</a><a href="#sistemas">Sistemas</a><a href="#quem-somos">Quem somos</a>
+   <a href="#setores">Setores</a><a href="#solucoes">Soluções</a><a href="#sistemas">Sistemas</a><a href="#gemeo">Gêmeo digital</a><a href="#quem-somos">Quem somos</a>
    <a class="lang" href="en/index.html" hreflang="en" lang="en" title="English version">EN</a>
    <a class="lang" href="es/index.html" hreflang="es" lang="es" title="Versión en español">ES</a>
    <a class="btn p" href="#contato">Fale conosco</a>
@@ -146,6 +146,28 @@
   </div>
  </div>
 </div></section>
+
+<!--gemeo-->
+<section class="sec" id="gemeo"><div class="in">
+ <div class="head rv">
+  <div><p class="k">Gêmeo digital</p><h2>O CRONOS em qualquer processo produtivo.</h2></div>
+  <p class="lead">Duas fábricas virtuais, processos bem diferentes, a mesma lógica: o CRONOS lê o processo em tempo real e aponta, antes do fim do turno, as decisões que recuperam produção, energia e material. Clique nas camadas ou arraste a cena.</p>
+ </div>
+ <div class="seg rv" id="gseg" role="tablist" aria-label="Escolha a fábrica">
+  <button role="tab" aria-selected="true" data-g="refinaria"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 40V20h6v20M20 40V10h8v30M32 40V24h6v16" fill="none" stroke="#d0d3d8" stroke-width="1.5"/><path d="M24 10V5" stroke="#c23a5a" stroke-width="2" stroke-linecap="round"/><path d="M6 40h36" stroke="#d0d3d8" stroke-width="1.5"/></svg><b>Refinaria</b><span>Destilação, tanques, energia e manutenção</span></button>
+  <button role="tab" aria-selected="false" data-g="cabos"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="none" stroke="#d0d3d8" stroke-width="1.5"/><circle cx="24" cy="24" r="7" fill="none" stroke="#c23a5a" stroke-width="2"/><circle cx="24" cy="24" r="12" fill="none" stroke="#d0d3d8" stroke-width=".8" stroke-dasharray="2 3"/></svg><b>Cabos elétricos</b><span>Da fusão do alumínio à bobina final</span></button>
+ </div>
+ <div class="gview rv"><iframe id="gif" title="Gêmeo digital do CRONOS" allow="fullscreen" data-q=""></iframe></div>
+ <div class="gfoot"><span>Fábricas virtuais com dados simulados, para demonstração.</span><a id="gfull" href="gemeo/refinaria.html?embed=1" target="_blank" rel="noopener">Abrir em tela cheia ↗</a></div>
+ <div class="gref" id="gref" hidden><h3>O que estudos e fornecedores reportam na fabricação de cabos</h3><p>Ganhos publicados com monitoramento avançado e inteligência artificial. Os números variam de planta para planta e servem como referência do potencial; os de fornecedores são declarações deles.</p><div class="gcards"><article><b>≈ 5%</b><h4>menos espessura de isolação</h4><p>Raio-X na saída da extrusora permite trabalhar perto da tolerância mínima.</p><a href="https://umformtechnik.net/wire/Content/Reports/Reliable-inline-quality-control-in-CV-lines" target="_blank" rel="noopener">Fornecedor de medição, linhas CV</a></article><article><b>−40%</b><h4>de sucata na extrusão</h4><p>Linhas antigas passaram a produzir orientadas por dados, com 85% mais capacidade.</p><a href="https://niotek.net/en/case-study/cable-manufacturing-enhanced-production" target="_blank" rel="noopener">Estudo de caso de fornecedor</a></article><article><b>até −37%</b><h4>de energia na trefilação</h4><p>Geometria das fieiras e velocidade ajustadas com base em dados (fio de aço).</p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10004244/" target="_blank" rel="noopener">Artigo científico, Materials</a></article><article><b>Preditiva</b><h4>no lingotamento e laminação</h4><p>Temperatura, vibração e deslocamento analisados em tempo real antecipam falhas.</p><a href="https://wiretech.com/2026/07/predictive-maintenance-in-continuous-casting-and-rolling-ccr-plants/" target="_blank" rel="noopener">Wire Technology, plantas CCR</a></article><article><b>IA</b><h4>prevê a espessura da isolação</h4><p>Aprendizado de máquina prevê a espessura do XLPE antes da medição final.</p><a href="https://www.engineeringletters.com/issues_v27/issue_4/EL_27_4_32.pdf" target="_blank" rel="noopener">Engineering Letters, vol. 27</a></article><article><b>−50%</b><h4>de sucata com gêmeo digital</h4><p>Em outra indústria de transformação, com 10% menos matéria-prima.</p><a href="https://www.sciencedirect.com/science/article/abs/pii/S2210537922000026" target="_blank" rel="noopener">Artigo científico, ScienceDirect</a></article></div></div>
+</div></section>
+<script>
+(()=>{const P='gemeo/',f=document.getElementById('gif'),seg=document.getElementById('gseg'),full=document.getElementById('gfull'),ref=document.getElementById('gref'),q=f.dataset.q;let atual='refinaria',carregado=false;
+const abre=g=>{atual=g;const u=P+g+'.html?embed=1'+q;full.href=u;ref.hidden=g!=='cabos';if(carregado)f.src=u;seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.g===g))};
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b)abre(b.dataset.g)});
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){carregado=true;f.src=P+atual+'.html?embed=1'+q;o.disconnect()}},{rootMargin:'400px'}).observe(f);})();
+</script>
+<!--/gemeo-->
 
 <section class="sec" id="quem-somos"><div class="in">
  <div class="about rv">
