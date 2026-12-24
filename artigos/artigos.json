@@ -1,5 +1,13 @@
 [
  {
+  "codigo": "ART-002",
+  "slug": "mineracao-resiliencia-operacional-integrar-dados-da-planta",
+  "titulo": "Mineração: resiliência operacional começa por integrar os dados da planta",
+  "resumo": "O que o caso de um moinho em Paragominas mostra sobre cruzar sinais de processo e registro de paradas, e por onde começar.",
+  "tema": "Mineração",
+  "data": "2026-12-24"
+ },
+ {
   "codigo": "ART-001",
   "slug": "correias-transportadoras-o-que-medir",
   "titulo": "Correias transportadoras: o que medir antes que o rolete trave",
