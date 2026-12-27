@@ -329,7 +329,7 @@ const S=[
 document.getElementById('svc').innerHTML=S.map(([i,t,p,l])=>`<article><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
 
 // Systems: switch between CRONOS and VILI
-const seg=document.querySelector('#sistemas .seg'),PAN={cronos:document.getElementById('cronos'),vili:document.getElementById('vili')};
+const seg=document.querySelector('#systems .seg'),PAN={cronos:document.getElementById('cronos'),vili:document.getElementById('vili')};
 seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));
  Object.entries(PAN).forEach(([k,p])=>{const on=b.getAttribute('aria-controls')===k;p.hidden=!on;if(on){p.classList.add('vis');p.classList.remove('anim');void p.offsetWidth;p.classList.add('anim')}})});
