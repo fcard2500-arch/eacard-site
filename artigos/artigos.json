@@ -5,7 +5,21 @@
   "titulo": "Mineração: resiliência operacional começa por integrar os dados da planta",
   "resumo": "O que o caso de um moinho em Paragominas mostra sobre cruzar sinais de processo e registro de paradas, e por onde começar.",
   "tema": "Mineração",
-  "data": "2026-12-24"
+  "data": "2026-12-24",
+  "idiomas": {
+   "en": {
+    "slug": "mining-operational-resilience-integrating-plant-data",
+    "titulo": "Mining: operational resilience starts with integrating plant data",
+    "resumo": "What the case of a mill in Paragominas, Brazil, shows about combining process signals with stoppage records, and where to start.",
+    "tema": "Mining"
+   },
+   "es": {
+    "slug": "mineria-resiliencia-operativa-integrar-datos-de-la-planta",
+    "titulo": "Minería: la resiliencia operativa comienza por integrar los datos de la planta",
+    "resumo": "Qué muestra el caso de un molino en Paragominas, Brasil, sobre cruzar señales de proceso y registro de paradas, y por dónde comenzar.",
+    "tema": "Minería"
+   }
+  }
  },
  {
   "codigo": "ART-001",
