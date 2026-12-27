@@ -26,6 +26,7 @@
 .corpo .dest{border-left:2px solid var(--vinho);background:rgba(194,58,90,.08);padding:20px 24px;margin-block:32px;font:var(--hw) clamp(20px,2vw,24px)/1.4 var(--fd);color:var(--ink)}
 .corpo .tl{max-width:1000px;margin-block:40px}.tl img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
 .tl figcaption{font-size:14px;color:var(--mute);margin-top:12px}
+.corpo .fig{max-width:720px}
 .corpo .tb{max-width:920px;overflow-x:auto;margin-block:32px}.tb table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 .tb th,.tb td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line);color:#d5d6d8}.tb th{color:var(--ink);font-weight:500;border-color:var(--line2)}
 .fontes{border-top:1px solid var(--line);margin-top:56px!important}.fontes h2{font-size:24px;margin-top:32px}
