@@ -24,11 +24,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eacard.com.br/"/>
   </url>
-  <!--privacidade-->
-  <url><loc>https://eacard.com.br/privacidade/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://eacard.com.br/en/privacy/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://eacard.com.br/es/privacidad/</loc><lastmod>2026-12-27</lastmod></url>
-  <!--/privacidade-->
   <!--vendas-->
   <url><loc>https://eacard.com.br/cronos/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eacard.com.br/cronos/"/><xhtml:link rel="alternate" hreflang="en" href="https://eacard.com.br/en/cronos/"/><xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/cronos/"/></url>
   <url><loc>https://eacard.com.br/en/cronos/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eacard.com.br/cronos/"/><xhtml:link rel="alternate" hreflang="en" href="https://eacard.com.br/en/cronos/"/><xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/cronos/"/></url>
@@ -37,6 +32,11 @@
   <url><loc>https://eacard.com.br/en/services/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eacard.com.br/servicos/"/><xhtml:link rel="alternate" hreflang="en" href="https://eacard.com.br/en/services/"/><xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/servicios/"/></url>
   <url><loc>https://eacard.com.br/es/servicios/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eacard.com.br/servicos/"/><xhtml:link rel="alternate" hreflang="en" href="https://eacard.com.br/en/services/"/><xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/servicios/"/></url>
   <!--/vendas-->
+  <!--privacidade-->
+  <url><loc>https://eacard.com.br/privacidade/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://eacard.com.br/en/privacy/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://eacard.com.br/es/privacidad/</loc><lastmod>2026-12-27</lastmod></url>
+  <!--/privacidade-->
   <!--artigos-->
   <url><loc>https://eacard.com.br/artigos/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eacard.com.br/artigos/"/><xhtml:link rel="alternate" hreflang="en" href="https://eacard.com.br/en/articles/"/><xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/articulos/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://eacard.com.br/artigos/"/></url>
   <url><loc>https://eacard.com.br/en/articles/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://eacard.com.br/artigos/"/><xhtml:link rel="alternate" hreflang="en" href="https://eacard.com.br/en/articles/"/><xhtml:link rel="alternate" hreflang="es" href="https://eacard.com.br/es/articulos/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://eacard.com.br/artigos/"/></url>
