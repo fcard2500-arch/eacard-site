@@ -6,6 +6,8 @@
   "resumo": "O que o caso de um moinho em Paragominas mostra sobre cruzar sinais de processo e registro de paradas, e por onde começar.",
   "tema": "Mineração",
   "data": "2026-12-24",
+  "atualizado": "2026-12-27",
+  "desenho": 1,
   "idiomas": {
    "en": {
     "slug": "mining-operational-resilience-integrating-plant-data",
